@@ -1,0 +1,27 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0) — TLA-Verify v0.1 Calibration Data & Evaluation Receipts
+
+Copyright (c) 2026 Tim Maxwell
+
+Scope of CC BY 4.0 Coverage in TLA-Verify v0.1:
+Unless otherwise noted, all non-code data, media, and evaluation receipts packaged with TLA-Verify v0.1—specifically:
+  - the 3 staged 4K CFR30 studio calibration clips (`data/clips/*.mp4`, distributed in `tla-verify-v0.1-data.zip`),
+  - clean-reveal ground-truth frames, 4K pixel masks, and ROI verification sheets (`data/ground_truth/frames/*.png`, `data/ground_truth/masks/*.png`, `data/ground_truth/suite_clip*_roi_check.png`, distributed in `tla-verify-v0.1-data.zip`),
+  - ground-truth manifest and registration measurements (`data/ground_truth/suite_gt.json`),
+  - derived 4-cue analog reference corridor tables (`data/corridors/*.csv`), and
+  - frozen blind diagnostic receipts and suite audit report (`expected/*`)
+are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Full License Text & Summary:
+  https://creativecommons.org/licenses/by/4.0/
+  https://creativecommons.org/licenses/by/4.0/legalcode.txt
+
+Attribution:
+When sharing, adapting, or citing these calibration media files, ground-truth annotations, corridor tables, or diagnostic receipts, please credit:
+  Tim Maxwell, "TLA-Verify v0.1: Deterministic Mark-Conservation & Occlusion-Cycle Diagnostic Suite" (2026), licensed under CC BY 4.0.
+
+Separate Governance of Volume I Historical Archive (Explicit Exclusion):
+This CC BY 4.0 grant applies ONLY to the TLA-Verify v0.1 calibration media, derived 4-cue corridor tables, ground-truth annotations, and diagnostic receipts listed above.
+The Volume I Time-Lapse Artifacts historical archive (`maxwellinked/time-lapse-artifacts`, DOI `10.57967/hf/10529`, comprising 1,438 archival recordings across 488 works and its companion repositories) is NOT relicensed here and remains separately governed under `CC BY-NC 4.0` together with its `ADDITIONAL_PERMISSIONS.md` (`CC+` commercial/AI training terms).
+
+Source Code License Pointer:
+All software source code and diagnostic runner scripts in `src/` and `scripts/` are licensed separately under the MIT License; see `LICENSE-CODE`.

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+_venv*/
+dist/
+data/clips/
+data/ground_truth/frames/
+data/ground_truth/masks/
+data/ground_truth/suite_clip*_roi_check.png
